@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /warren/
+
+Sitemap: https://slava-gusak.ru/sitemap.xml
